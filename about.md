@@ -1,1 +1,1 @@
-这是it行业关键字wiki
+it industry wiki
