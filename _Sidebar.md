@@ -1,2 +1,2 @@
-sidebar
-[about](about)
+- [about](about)
+- [home](home)
